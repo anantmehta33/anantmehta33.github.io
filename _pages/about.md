@@ -31,10 +31,12 @@ Hi! I am a first-year Ph.D. student in Computer Science at Texas A&M University,
 
 # 📝 Publications 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Coming Soon</div><img src='images/teaser-radeo-v2.jpg' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
+<div class='paper-box'>
+<div class='paper-box-text' markdown="1" style="max-width:100%; padding-left:0;">
 
 RADEO: A Unified Self-supervised Foundation Model Across Diverse Medical Imaging Modalities
+
+<span style="color:green">**US Patent Pending**</span>
 
 *Full paper, code and details will be released in the next 10–15 days. Stay tuned!*
 </div>
