@@ -34,11 +34,9 @@ Hi! I am a first-year Ph.D. student in Computer Science at Texas A&M University,
 <div class='paper-box'>
 <div class='paper-box-text' markdown="1" style="max-width:100%; padding-left:0;">
 
-RADEO: A Unified Self-supervised Foundation Model Across Diverse Medical Imaging Modalities
+RADEO: A Unified Self-supervised Foundation Model Across Diverse Medical Imaging Modalities <span style="color:green">**(US Patent Pending)**</span>
 
-<span style="color:green">**US Patent Pending**</span>
-
-*Full paper, code and details will be released in the next 10–15 days. Stay tuned!*
+<span style="color:black">**Full paper, code and details will be released in the next 10–15 days. Stay tuned!**</span>
 </div>
 </div>
 
