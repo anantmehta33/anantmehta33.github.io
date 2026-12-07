@@ -37,6 +37,13 @@ Hi! I am a first-year Ph.D. student in Computer Science at Texas A&M University,
 RADEO: A Unified Self-supervised Foundation Model Across Diverse Medical Imaging Modalities <span style="color:green">**(US Patent Pending)**</span>
 
 <span style="color:black">**Full paper, code and details will be released in the next 10–15 days. Stay tuned!**</span>
+
+<div style="display:flex; flex-wrap:wrap; align-items:center; gap:22px; margin-top:0.8em;">
+  <img src="images/logos/texas-am.png" alt="Texas A&M University" style="height:40px; width:auto; box-shadow:none;">
+  <img src="images/logos/hagler-institute.png" alt="Hagler Institute for Advanced Study" style="height:40px; width:auto; box-shadow:none;">
+  <img src="images/logos/mayo-clinic.png" alt="Mayo Clinic" style="height:44px; width:auto; box-shadow:none;">
+  <img src="images/logos/houston-methodist.png" alt="Houston Methodist" style="height:34px; width:auto; box-shadow:none;">
+</div>
 </div>
 </div>
 
