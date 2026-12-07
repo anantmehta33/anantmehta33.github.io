@@ -48,7 +48,7 @@ Hi! I am a first-year Ph.D. student in Computer Science at Texas A&M University,
   <span class="radeo-pill"><span class="radeo-dot"></span>Coming Soon</span>
   <div class="radeo-title">RADEO: A Unified Self-supervised Foundation Model Across Diverse Medical Imaging Modalities <span style="color:green">(US Patent Pending)</span></div>
   <div class="radeo-tag">One model to see them all.</div>
-  <div style="color:#000;font-weight:700;">Full paper and details drop on December 15, 2026. Stay tuned!</div>
+  <div style="color:#000;font-weight:700;">Full paper and details drop in the third week of December 2026. Stay tuned!</div>
   <div class="radeo-logos">
     <img src="images/logos/texas-am.png" alt="Texas A&M University" style="height:40px;">
     <img src="images/logos/hagler-institute.png" alt="Hagler Institute for Advanced Study" style="height:40px;">
