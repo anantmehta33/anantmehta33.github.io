@@ -31,17 +31,12 @@ Hi! I am a first-year Ph.D. student in Computer Science at Texas A&M University,
 
 # 📝 Publications 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint Soon</div><img src='images/teaser-radeo-v2.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Coming Soon</div><img src='images/teaser-radeo-v2.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 RADEO: A Unified Self-supervised Foundation Model Across Diverse Medical Imaging Modalities
 
-**Anant Mehta**, Vicente Balmaseda, Xiyuan Wei, Ryan King, Varsha Goalla, Girish Bathla, Sadeer G. Al-Kindi, Kyle J. Myers, Tianbao Yang
-
-<span style="color:green">**US Patent Pending**</span> · Under Review
-- Led the development and pretraining of **RADEO**, a single **multi-modality foundation model** self-supervised pretrained on **millions of images** spanning **14+ medical imaging modalities**.
-- RADEO beats Google Research's **MedSigLIP**, the image encoder used in [MedGemma](https://deepmind.google/models/gemma/medgemma/), and achieves a **mean rank of 1** across various tasks.
-- Scaled RADEO to a larger model with **700+ GPUs** in a heroic run on [**VISION**](https://vision.tamus.edu/), the Texas A&M System's NVIDIA DGX SuperPOD (**#66** on the June 2026 TOP500 list), achieving state-of-the-art performance among medical foundation models.
+*Full paper, code and details will be released in the next 10–15 days. Stay tuned!*
 </div>
 </div>
 
