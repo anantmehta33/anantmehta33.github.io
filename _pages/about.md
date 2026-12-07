@@ -39,10 +39,6 @@ Hi! I am a first-year Ph.D. student in Computer Science at Texas A&M University,
 @keyframes radeoPulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.3;transform:scale(.6)}}
 .radeo-title{font-weight:700;font-size:1.05em;margin:.6em 0 .2em;}
 .radeo-tag{font-size:1.25em;font-weight:800;margin:.5em 0;background:linear-gradient(90deg,#500000,#0a5bb5,#7b2ff7);-webkit-background-clip:text;background-clip:text;color:transparent;}
-.radeo-count{display:flex;gap:10px;flex-wrap:wrap;margin:.7em 0;}
-.radeo-count div{min-width:62px;text-align:center;padding:6px 8px;border-radius:10px;background:#f4f6fb;border:1px solid #e3e7f0;}
-.radeo-count b{display:block;font-size:1.35em;font-variant-numeric:tabular-nums;color:#1d2433;}
-.radeo-count span{font-size:.68em;text-transform:uppercase;letter-spacing:.06em;color:#666;}
 .radeo-logos{display:flex;flex-wrap:wrap;align-items:center;gap:22px;margin-top:1em;padding-top:.9em;border-top:1px dashed #ddd;}
 .radeo-logos img{width:auto;box-shadow:none !important;}
 </style>
@@ -52,13 +48,7 @@ Hi! I am a first-year Ph.D. student in Computer Science at Texas A&M University,
   <span class="radeo-pill"><span class="radeo-dot"></span>Coming Soon</span>
   <div class="radeo-title">RADEO: A Unified Self-supervised Foundation Model Across Diverse Medical Imaging Modalities <span style="color:green">(US Patent Pending)</span></div>
   <div class="radeo-tag">One model to see them all.</div>
-  <div style="color:#000;font-weight:700;">Full paper, code and details drop on December 15, 2026. Stay tuned!</div>
-  <div class="radeo-count" id="radeo-count">
-    <div><b id="rc-d">--</b><span>Days</span></div>
-    <div><b id="rc-h">--</b><span>Hours</span></div>
-    <div><b id="rc-m">--</b><span>Minutes</span></div>
-    <div><b id="rc-s">--</b><span>Seconds</span></div>
-  </div>
+  <div style="color:#000;font-weight:700;">Full paper and details drop on December 15, 2026. Stay tuned!</div>
   <div class="radeo-logos">
     <img src="images/logos/texas-am.png" alt="Texas A&M University" style="height:40px;">
     <img src="images/logos/hagler-institute.png" alt="Hagler Institute for Advanced Study" style="height:40px;">
@@ -68,23 +58,6 @@ Hi! I am a first-year Ph.D. student in Computer Science at Texas A&M University,
 </div>
 </div>
 
-<script>
-(function(){
-  var target=new Date("2026-12-15T00:00:00-06:00").getTime();
-  function pad(n){return n<10?"0"+n:""+n;}
-  function tick(){
-    var el=document.getElementById("radeo-count"); if(!el) return;
-    var diff=target-Date.now();
-    if(diff<=0){el.innerHTML='<div style="min-width:auto;padding:6px 12px;"><b style="font-size:1em;">Released! Check back for the paper link.</b></div>';return;}
-    document.getElementById("rc-d").textContent=Math.floor(diff/864e5);
-    document.getElementById("rc-h").textContent=pad(Math.floor(diff/36e5)%24);
-    document.getElementById("rc-m").textContent=pad(Math.floor(diff/6e4)%60);
-    document.getElementById("rc-s").textContent=pad(Math.floor(diff/1e3)%60);
-    setTimeout(tick,1000);
-  }
-  if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",tick);}else{tick();}
-})();
-</script>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026 Spotlight (Top 3%)</div><img src='images/teaser-tuneclip.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
