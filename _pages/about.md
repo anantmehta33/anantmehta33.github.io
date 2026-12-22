@@ -20,8 +20,8 @@ redirect_from:
 Hi! I am a first-year Ph.D. student in Computer Science at Texas A&M University, working in the [OptMAI Lab](https://people.tamu.edu/~tianbao-yang/) advised by [Dr. Tianbao Yang](https://people.tamu.edu/~tianbao-yang/). My research focuses on **large-scale multimodal foundation models**, in particular **pretraining methods**, **optimization**, and **scalable distributed training pipelines**. I have experience pretraining foundation models on **highly multimodal data** with diverse distributions spanning **14+ medical imaging modalities**.
 
 # 🔥 News
+- *2026.12*: Filed a US patent application for RADEO, our unified multi-modality foundation model for medical imaging.
 - *2026.12*: Our paper, "RADEO: A Unified Self-supervised Foundation Model Across Diverse Medical Imaging Modalities", is now out on arXiv! [[paper]](https://arxiv.org/abs/2612.32389)
-- *2026.11*: A US patent application for RADEO, our unified multi-modality foundation model for medical imaging, is now pending.
 - *2026.10*: Received the NeurIPS 2026 Travel Award.
 - *2026.09*: Our paper, "Tune-Up Open-Weight CLIP: Optimization Framework for Self-Supervised Fine-tuning of CLIP" (TuneCLIP), was accepted at NeurIPS 2026 as a <span style="color:red">Spotlight</span> (top 3%)! [[paper]](https://arxiv.org/abs/2601.09859) [[code]](https://github.com/Optimization-AI/TuneCLIP)
 - *2026.08*: Started my Ph.D. in Computer Science at Texas A&M University under [Prof. Tianbao Yang](https://people.tamu.edu/~tianbao-yang/).
@@ -39,7 +39,7 @@ Hi! I am a first-year Ph.D. student in Computer Science at Texas A&M University,
 
 **Anant Mehta**, Vicente Balmaseda, Xiyuan Wei, Ryan King, Varsha Goalla, Girish Bathla, Sadeer G. Al-Kindi, Kyle J. Myers, Tianbao Yang
 
-[**Paper**](https://arxiv.org/abs/2612.32389) · <span style="color:green">**US Patent Pending**</span>
+[**Paper**](https://arxiv.org/abs/2612.32389) · <span style="color:green">**US Patent Filed**</span>
 - Led the development and pretraining of **RADEO**, a single **multi-modality foundation model** self-supervised pretrained on **millions of images** spanning **14+ medical imaging modalities**.
 - RADEO pairs a shared backbone with a **modality-aware conditioning pathway** that handles heterogeneity across imaging modalities, designed to scale across diverse data.
 - RADEO outperforms models from **400M to 1B+ parameters**, spanning vision-language models (VLMs) to vision foundation models (VFMs), achieving the **best average rank** across tasks.
