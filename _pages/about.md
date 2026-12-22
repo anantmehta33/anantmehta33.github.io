@@ -32,7 +32,7 @@ Hi! I am a first-year Ph.D. student in Computer Science at Texas A&M University,
 
 # 📝 Publications 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/teaser-radeo-v2.jpg' alt="RADEO" width="100%"><div style="display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:14px; margin-top:12px;"><img src="images/logos/texas-am.png" alt="Texas A&M University" style="height:30px; width:auto; box-shadow:none;"><img src="images/logos/hagler-institute.png" alt="Hagler Institute for Advanced Study" style="height:30px; width:auto; box-shadow:none;"><img src="images/logos/mayo-clinic.png" alt="Mayo Clinic" style="height:34px; width:auto; box-shadow:none;"><img src="images/logos/houston-methodist.png" alt="Houston Methodist" style="height:24px; width:auto; box-shadow:none;"></div></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/teaser-radeo-v2.jpg' alt="RADEO" width="100%"><div style="display:grid; grid-template-columns:1fr 1fr; gap:14px 18px; align-items:center; justify-items:center; margin:14px auto 0; max-width:400px;"><img src="images/logos/texas-am.png" alt="Texas A&M University" style="height:52px; width:auto; box-shadow:none;"><img src="images/logos/hagler-institute.png" alt="Hagler Institute for Advanced Study" style="height:52px; width:auto; box-shadow:none;"><img src="images/logos/mayo-clinic.png" alt="Mayo Clinic" style="height:60px; width:auto; box-shadow:none;"><img src="images/logos/houston-methodist.png" alt="Houston Methodist" style="height:42px; width:auto; box-shadow:none;"></div></div></div>
 <div class='paper-box-text' markdown="1">
 
 [RADEO: A Unified Self-supervised Foundation Model Across Diverse Medical Imaging Modalities](https://arxiv.org/abs/2612.32389)
@@ -40,7 +40,7 @@ Hi! I am a first-year Ph.D. student in Computer Science at Texas A&M University,
 **Anant Mehta**, Vicente Balmaseda, Xiyuan Wei, Ryan King, Varsha Goalla, Girish Bathla, Sadeer G. Al-Kindi, Kyle J. Myers, Tianbao Yang
 
 [**Paper**](https://arxiv.org/abs/2612.32389) <span style="display:inline-block; margin-left:8px; padding:2px 10px; border-radius:999px; background:#e8f5e9; border:1px solid #2e7d32; color:#2e7d32; font-size:0.85em; font-weight:700;">✓ US Patent Filed</span>
-- Led the development and pretraining of **RADEO**, a single **multi-modality foundation model** self-supervised pretrained on **millions of images** spanning **14+ medical imaging modalities**.
+- Led the development and pretraining of **RADEO**, a single **multi-modality foundation model** self-supervised pretrained on **~60M images** spanning **14+ medical imaging modalities**.
 - RADEO pairs a shared backbone with a **modality-aware conditioning pathway** that handles heterogeneity across imaging modalities, designed to scale across diverse data.
 - RADEO outperforms models from **400M to 1B+ parameters**, spanning vision-language models (VLMs) to vision foundation models (VFMs), achieving the **best average rank** across tasks.
 
