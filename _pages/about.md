@@ -20,6 +20,7 @@ redirect_from:
 Hi! I am a first-year Ph.D. student in Computer Science at Texas A&M University, working in the [OptMAI Lab](https://people.tamu.edu/~tianbao-yang/) advised by [Dr. Tianbao Yang](https://people.tamu.edu/~tianbao-yang/). My research focuses on **large-scale multimodal foundation models**, in particular **pretraining methods**, **optimization**, and **scalable distributed training pipelines**. I have experience pretraining foundation models on **highly multimodal data** with diverse distributions spanning **14+ medical imaging modalities**.
 
 # 🔥 News
+- *2026.12*: Our paper, "RADEO: A Unified Self-supervised Foundation Model Across Diverse Medical Imaging Modalities", is now out on arXiv! [[paper]](https://arxiv.org/abs/2612.32389)
 - *2026.11*: A US patent application for RADEO, our unified multi-modality foundation model for medical imaging, is now pending.
 - *2026.10*: Received the NeurIPS 2026 Travel Award.
 - *2026.09*: Our paper, "Tune-Up Open-Weight CLIP: Optimization Framework for Self-Supervised Fine-tuning of CLIP" (TuneCLIP), was accepted at NeurIPS 2026 as a <span style="color:red">Spotlight</span> (top 3%)! [[paper]](https://arxiv.org/abs/2601.09859) [[code]](https://github.com/Optimization-AI/TuneCLIP)
@@ -31,33 +32,27 @@ Hi! I am a first-year Ph.D. student in Computer Science at Texas A&M University,
 
 # 📝 Publications 
 
-<style>
-.radeo-card{position:relative;border-radius:14px;padding:1.4em 1.5em;margin:0.5em 0;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(120deg,#500000,#0a5bb5,#7b2ff7,#500000) border-box;border:2px solid transparent;background-size:100% 100%,300% 300%;animation:radeoBorder 8s ease infinite;box-shadow:0 6px 24px rgba(10,91,181,.12);}
-@keyframes radeoBorder{0%{background-position:0 0,0% 50%}50%{background-position:0 0,100% 50%}100%{background-position:0 0,0% 50%}}
-.radeo-pill{display:inline-flex;align-items:center;gap:6px;font-size:.72em;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:linear-gradient(90deg,#500000,#7b2ff7);padding:3px 10px;border-radius:999px;}
-.radeo-dot{width:7px;height:7px;border-radius:50%;background:#fff;animation:radeoPulse 1.4s ease-in-out infinite;}
-@keyframes radeoPulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.3;transform:scale(.6)}}
-.radeo-title{font-weight:700;font-size:1.05em;margin:.6em 0 .2em;}
-.radeo-tag{font-size:1.25em;font-weight:800;margin:.5em 0;background:linear-gradient(90deg,#500000,#0a5bb5,#7b2ff7);-webkit-background-clip:text;background-clip:text;color:transparent;}
-.radeo-logos{display:flex;flex-wrap:wrap;align-items:center;gap:22px;margin-top:1em;padding-top:.9em;border-top:1px dashed #ddd;}
-.radeo-logos img{width:auto;box-shadow:none !important;}
-</style>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/teaser-radeo-v2.jpg' alt="RADEO" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
 
-<div class='paper-box' style="border-bottom:none;">
-<div class="radeo-card" style="width:100%;">
-  <span class="radeo-pill"><span class="radeo-dot"></span>Coming Soon</span>
-  <div class="radeo-title">RADEO: A Unified Self-supervised Foundation Model Across Diverse Medical Imaging Modalities <span style="color:green">(US Patent Pending)</span></div>
-  <div class="radeo-tag">One model to see them all.</div>
-  <div style="color:#000;font-weight:700;">Full paper and details drop in the third week of December 2026. Stay tuned!</div>
-  <div class="radeo-logos">
-    <img src="images/logos/texas-am.png" alt="Texas A&M University" style="height:40px;">
-    <img src="images/logos/hagler-institute.png" alt="Hagler Institute for Advanced Study" style="height:40px;">
-    <img src="images/logos/mayo-clinic.png" alt="Mayo Clinic" style="height:44px;">
-    <img src="images/logos/houston-methodist.png" alt="Houston Methodist" style="height:34px;">
-  </div>
+[RADEO: A Unified Self-supervised Foundation Model Across Diverse Medical Imaging Modalities](https://arxiv.org/abs/2612.32389)
+
+**Anant Mehta**, Vicente Balmaseda, Xiyuan Wei, Ryan King, Varsha Goalla, Girish Bathla, Sadeer G. Al-Kindi, Kyle J. Myers, Tianbao Yang
+
+[**Paper**](https://arxiv.org/abs/2612.32389) · <span style="color:green">**US Patent Pending**</span>
+- Led the development and pretraining of **RADEO**, a single **multi-modality foundation model** self-supervised pretrained on **millions of images** spanning **14+ medical imaging modalities**.
+- RADEO pairs a shared backbone with a **modality-aware conditioning pathway** that handles heterogeneity across imaging modalities, designed to scale across diverse data.
+- RADEO outperforms models from **400M to 1B+ parameters**, spanning vision-language models (VLMs) to vision foundation models (VFMs), achieving the **best average rank** across tasks.
+- Scaled RADEO to a larger model with **700+ GPUs** in a heroic run on [**VISION**](https://vision.tamus.edu/), the Texas A&M System's NVIDIA DGX SuperPOD (**#66** on the June 2026 TOP500 list), achieving state-of-the-art performance among medical foundation models.
+
+<div style="display:flex; flex-wrap:wrap; align-items:center; gap:18px; margin-top:0.6em;">
+  <img src="images/logos/texas-am.png" alt="Texas A&M University" style="height:34px; width:auto; box-shadow:none;">
+  <img src="images/logos/hagler-institute.png" alt="Hagler Institute for Advanced Study" style="height:34px; width:auto; box-shadow:none;">
+  <img src="images/logos/mayo-clinic.png" alt="Mayo Clinic" style="height:38px; width:auto; box-shadow:none;">
+  <img src="images/logos/houston-methodist.png" alt="Houston Methodist" style="height:28px; width:auto; box-shadow:none;">
 </div>
 </div>
-
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026 Spotlight (Top 3%)</div><img src='images/teaser-tuneclip.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
